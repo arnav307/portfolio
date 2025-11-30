@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arnav Ghimire — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header id="header">
+    <div class="header-inner">
+      <a href="#home" class="logo">arnav ghimire</a>
+
+      <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="menu-button" class="menu-toggle" aria-expanded="false" aria-label="Open menu">
+        ☰
+      </button>
+    </div>
+
+    <!-- Background video (use a relative path or web URL) -->
+   <video autoplay loop muted playsinline class="bg-video">
+  <source src="video.mp4" type="video/mp4">
+</video>
+  </header>
+
+  
+  <main>
+    <section id="home" class="home">
+      <div class="home-content">
+        <h1>Hi — I'm Arnav Ghimire</h1>
+        <h3>Frontend Developer</h3>
+        <p>
+          I am a passionate Front-End Developer skilled in building responsive,
+          user-friendly, and visually appealing websites. I work with HTML, CSS,
+          and JavaScript to create clean interfaces and smooth user experiences.
+        </p>
+      </div>
+    </section>
+
+    
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>I am a dedicated Front-End Developer focused on creating clean, responsive, and user-friendly web interfaces. I enjoy turning ideas into fully functional websites using HTML, CSS, and JavaScript. My goal is to build fast, interactive, and visually appealing digital experiences.
+
+I am continuously learning new technologies and improving my skills to stay updated in the fast-growing tech world. Whether it’s building layouts, designing UI components, or optimizing user experience, I love solving problems and bringing creativity into my work.</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-list">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">Git</span>
+        </div>
+      </div>
+    </section>
+
+  
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div id="projects-grid">
+          <article class="project-card">
+            <h3>Project One</h3>
+            <p>Short description and tech used.</p>
+            <div class="card-actions">
+              <a class="btn" href="#">View</a>
+              <a class="btn" href="#">Code</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Project Two</h3>
+            <p>Short description and tech used.</p>
+            <div class="card-actions">
+              <a class="btn" href="#">View</a>
+              <a class="btn" href="#">Code</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contact-form" novalidate>
+          <label for="name">Name *</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+
+          <button type="submit" class="btn primary">Send</button>
+        </form>
+
+        <div id="form-message" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> arnav ghimire</p>
+    </div>
+  </footer>
+
+  <!-- Optional: small audio on hover/click (replace with your file if desired) -->
+  <audio id="click-sound" preload="auto">
+    <source src="click.mp3" type="" />
+  </audio>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

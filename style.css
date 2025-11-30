@@ -1,0 +1,247 @@
+/* Reset */
+* { margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; }
+
+/* Body */
+html,body{ height:100%; 
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; 
+  background: white; 
+  color: Black; }
+
+/* Scroll progress bar */
+#scroll-progress{
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  z-index: 9999;
+}
+
+/* Header */
+#header{ 
+  position: relative;
+   overflow: hidden; }
+
+/* header inner container (sticky nav) */
+.header-inner{
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 50;
+  background: grey;
+  backdrop-filter: blur(6px);
+}
+
+/* Logo */
+.logo{
+  font-size: 20px;
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+
+.nav-links{
+  list-style: none;
+  display: none; 
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: rgba(0,0,0,0.5);
+  position: absolute;
+  top: 64px;
+  right: 6%;
+  padding: 12px;
+  border-radius: 8px;
+  min-width: 160px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+}
+
+.nav-links.show {
+  display: flex;
+}
+
+.nav-links li a{
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  padding: 8px 12px;
+  display: block;
+}
+
+.nav-links li a:hover, .nav-links li a:focus{
+  color: #000;
+  background: var(--accent);
+  border-radius: 6px;
+}
+
+/* Menu toggle visible on mobile */
+.menu-toggle{
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--text);
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Background video */
+.bg-video{
+  position:absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.45) saturate(1.05);
+}
+
+.home{
+  min-height: 76vh;
+  display: flex;
+  align-items: center;
+  padding: 48px 6%;
+}
+
+.home-content{ 
+  max-width: 680px; 
+}
+
+.home-content h1{
+  font-size: 36px;
+  line-height: 1.05;
+  margin-bottom: 8px;
+}
+
+.home-content h3{
+  font-size: 24px;
+  color: #9fe5b3;
+  margin-bottom: 14px;
+}
+
+.home-content p{
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+/* Sections generic */
+.section{ padding: 48px 6%; }
+.container{ max-width: var(--max-width); margin: 0 auto; }
+
+/* Skills */
+.skills-list{
+  display:flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.skill{
+  background: rgba(255,255,255,0.04);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight:600;
+}
+
+/* Projects - grid */
+#projects-grid{
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+  margin-top: 16px;
+}
+.project-card{
+  background: var(--card);
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+.card-actions{ 
+  margin-top: 12px;
+   display:flex; 
+   gap:8px; 
+ }
+.btn{
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  background: rgba(255,255,255,0.03);
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* Contact form */
+#contact-form{
+ display:grid;
+ gap:10px; 
+ max-width:600px; 
+ margin-top:12px; 
+}
+input,textarea{
+  padding:10px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.02);
+  color: var(--text);
+}
+.btn.primary{ 
+  background: lightOrange; 
+  color:#000; 
+  border:none; }
+
+/* Footer */
+footer{ padding: 24px 6%; 
+  color: white; 
+  border-top: 1px solid rgba(255,255,255,0.03); }
+
+/* Tablet and up */
+@media (min-width: 768px){
+  .header-inner{ 
+    padding: 18px 8%; 
+  }
+  .nav-links{
+    position: static;
+    display: flex !important;
+    flex-direction: row;
+    background: transparent;
+    gap: 18px;
+    box-shadow: none;
+    padding: 0;
+  }
+  .nav-links li a{ 
+    padding: 6px 8px; 
+  }
+  .menu-toggle{ 
+    display: none;
+     }
+  .home-content h1{ 
+    font-size: 48px; 
+  }
+  .home-content h3{
+   font-size: 34px;
+    }
+  #projects-grid{ 
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px){
+  .header-inner{ 
+    padding: 20px 10%;
+     }
+  .home{ min-height: 80vh; 
+    padding: 80px 10%; 
+  }
+  #projects-grid{ grid-template-columns: repeat(3, 1fr); 
+    gap: 24px;
+     }
+}
